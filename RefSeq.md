@@ -1,4 +1,4 @@
-# Issues related to NCBI RefSeq resources for _Xenopus tropicalis_.
+# About NCBI RefSeq resources for _Xenopus tropicalis_.
 
 ## 2023_04
 * Mitochondrial genes have protein IDs, but not associated mRNA IDs.
